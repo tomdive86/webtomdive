@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Masukkan konfigurasi Anda di sini jika ada
-};
+  reactStrictMode: true,
 
-export default nextConfig;
+  experimental: {
+    typedRoutes: true
+  }
+}
+
+export default nextConfig
